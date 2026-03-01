@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ALPHA_NS_UI - Hero Sections Showcase by N Satish Kumar." />
+    <meta name="author" content="N Satish Kumar" />
+    <title>Hero Systems - ALPHA_NS_UI</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Oswald:wght@700&family=Montserrat:wght@300;600&display=swap"
+        rel="stylesheet" />
+    <link rel="icon"
+        href="https://image2url.com/r2/default/images/1772305406119-80e0ffb7-52e3-467e-8243-7e0feaab68bc.jpeg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style id="core-css">
+        /* Global Overrides */
+        body {
+            background: linear-gradient(135deg, #061017, #203a43, #0f2027);
+            background-size: 300% 300%;
+            animation: bgMove 25s ease infinite alternate;
+            font-family: 'Montserrat', sans-serif;
+            color: #d4af37;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        @keyframes bgMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            100% {
+                background-position: 100% 60%;
+            }
+        }
+
+        nav.top-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 72px;
+            background: rgba(8, 12, 25, 0.85);
+            backdrop-filter: blur(8px);
+            border-bottom: 1.5px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 45px;
+            z-index: 1010;
+        }
+
+        nav.top-nav .brand-text {
+            font-weight: 900;
+            font-size: 30px;
+            font-family: monospace;
+            color: #80e0ff;
+            letter-spacing: 2.3px;
+        }
+
+        /* Hero Common Classes */
+        .neon-text-cyan {
+            color: #80e0ff;
+            text-shadow: 0 0 8px rgba(128, 224, 255, 0.8), 0 0 20px rgba(128, 224, 255, 0.5);
+        }
+
+        .neon-text-pink {
+            color: #ff00ea;
+            text-shadow: 0 0 8px rgba(255, 0, 234, 0.8), 0 0 20px rgba(255, 0, 234, 0.5);
+        }
+
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(128, 224, 255, 0.2);
+            border-radius: 12px;
+        }
+
+        /* Animation utilities */
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .scanlines::before {
+            content: " ";
+            display: block;
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%),
+                linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+            z-index: 9999;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+            opacity: 0.6;
+            /* ADDED FOR CLARITY */
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #00f2ff;
+        }
+    </style>
+</head>
+
+<body class="scanlines relative pt-[130px] px-10 pb-[130px]">
+
+    <nav class="top-nav" role="banner">
+        <div class="flex items-center gap-4">
+            <img src="https://image2url.com/r2/default/images/1772305406119-80e0ffb7-52e3-467e-8243-7e0feaab68bc.jpeg"
+                height="52" width="52" class="rounded-lg shadow-[0_0_15px_#80e0ff]">
+            <div class="brand-text">ALPHA_NS_UI</div>
+        </div>
+        <button
+            class="text-cyan-400 font-mono text-sm border border-cyan-500/50 px-4 py-2 hover:bg-cyan-500 hover:text-black transition-all"
+            onclick="alert('Contact: nsxy09@gmail.com')">
+            HELP // nsxy09@gmail.com
+        </button>
+    </nav>
+
+    <main class="max-w-7xl mx-auto">
+        <header class="mb-20 border-l-4 border-cyan-400 pl-8">
+            <h1 class="text-7xl font-black uppercase text-cyan-400 tracking-tighter">Hero<br><span
+                    class="text-white">Galleria</span></h1>
+            <p class="text-cyan-400/70 mt-4 max-w-xl font-mono">Premium interface foundations for modern node systems.
+                Crafted by N Satish Kumar.</p>
+        </header>
+
+        <!-- HERO VARIATION 01: MINIMALIST NEON -->
+        <section class="demo-item mb-40">
+            <div
+                class="hero-01 bg-black/40 p-20 flex flex-col items-center text-center rounded-2xl border border-cyan-500/20">
+                <div class="text-[10px] text-cyan-400 tracking-[10px] uppercase mb-8 opacity-50">Visual_Protocol_01
+                </div>
+                <h2 class="text-8xl font-black uppercase tracking-tighter mb-6 neon-text-cyan">Sub-Zero<br>Systems</h2>
+                <p class="text-cyan-300/60 max-w-lg mb-12 font-light tracking-wide text-lg">Next-generation rendering
+                    pipeline for modular decentralized applications.</p>
+                <div class="flex gap-4">
+                    <button
+                        class="px-10 py-4 bg-cyan-500 text-black font-black uppercase tracking-widest hover:scale-110 transition-transform">Initialize</button>
+                    <button
+                        class="px-10 py-4 border border-cyan-500 text-cyan-500 font-black uppercase tracking-widest hover:bg-cyan-500/10 transition-all">Documentation</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- HERO VARIATION 02: GLASSMOPRHISM SPLIT -->
+        <section class="demo-item mb-40">
+            <div class="hero-02 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center p-12 glass-panel">
+                <div>
+                    <span
+                        class="px-3 py-1 bg-pink-500 text-black font-black text-[10px] rounded mb-6 inline-block">BETA_V2.0</span>
+                    <h2 class="text-6xl font-black text-white leading-tight mb-6">Experience<br><span
+                            class="text-pink-500">Flux Geometry</span></h2>
+                    <p class="text-slate-400 text-lg mb-8 leading-relaxed">Adaptive interface architecture that reacts
+                        to user interactions in real-time. Built on the core Alpha Node engine.</p>
+                    <div class="flex items-center gap-6">
+                        <button
+                            class="w-16 h-16 rounded-full bg-pink-500 flex items-center justify-center shadow-[0_0_20px_#ec4899]">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="black">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </button>
+                        <span class="text-pink-500 font-black tracking-widest">WATCH_DEMO</span>
+                    </div>
+                </div>
+                <div class="relative h-[400px] flex items-center justify-center">
+                    <div class="w-64 h-64 bg-pink-500/20 rounded-full blur-3xl absolute animate-pulse"></div>
+                    <div
+                        class="w-48 h-48 border-2 border-pink-500/50 rotate-45 flex items-center justify-center animate-float">
+                        <div class="w-32 h-32 border border-white/30 -rotate-12"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HERO VARIATION 03: 3D DEPTH GRID -->
+        <section class="demo-item mb-40">
+            <div
+                class="hero-03 h-[600px] bg-[#050510] relative overflow-hidden flex items-center justify-center rounded-3xl border border-yellow-500/30">
+                <div class="absolute inset-0 opacity-20"
+                    style="background-image: linear-gradient(#d4af37 1px, transparent 1px), linear-gradient(90deg, #d4af37 1px, transparent 1px); background-size: 50px 50px;">
+                </div>
+                <div class="relative z-10 text-center">
+                    <h2 class="text-9xl font-black text-transparent text-stroke-2"
+                        style="-webkit-text-stroke: 1px #d4af37;">ALPHA_NS</h2>
+                    <h2 class="text-8xl font-black text-yellow-500 -mt-12 tracking-widest"
+                        style="text-shadow: 0 0 30px #d4af37;">REVOLUTION</h2>
+                    <div class="mt-12 flex justify-center gap-20">
+                        <div class="text-left font-mono">
+                            <div class="text-yellow-500 font-black">STABILITY</div>
+                            <div class="text-4xl text-white">99.99%</div>
+                        </div>
+                        <div class="text-left font-mono">
+                            <div class="text-yellow-500 font-black">LATENCY</div>
+                            <div class="text-4xl text-white">2.4ms</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute bottom-10 animate-bounce">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#d4af37" stroke-width="2">
+                        <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- HERO VARIATION 04: COMMAND CENTER -->
+        <section class="demo-item mb-40">
+            <div
+                class="hero-04 p-16 bg-gradient-to-br from-black to-slate-900 border-l-[20px] border-emerald-500 shadow-2xl">
+                <div class="flex items-center gap-2 mb-10">
+                    <div class="w-3 h-3 bg-emerald-500 rounded-full"></div>
+                    <span class="font-mono text-emerald-500 tracking-tighter">CONNECTION_SECURED: LOCALHOST_4040</span>
+                </div>
+                <h2 class="text-5xl font-black text-white uppercase italic mb-8">Node_System_Control</h2>
+                <div class="grid grid-cols-3 gap-8 mb-12">
+                    <div class="bg-emerald-500/10 p-6 border border-emerald-500/30">
+                        <span class="text-emerald-500 text-xs block mb-2">CPU_LOAD</span>
+                        <div class="w-full h-1 bg-slate-800">
+                            <div class="w-[45%] h-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+                    <div class="bg-emerald-500/10 p-6 border border-emerald-500/30">
+                        <span class="text-emerald-500 text-xs block mb-2">MEM_SYNC</span>
+                        <div class="w-full h-1 bg-slate-800">
+                            <div class="w-[82%] h-full bg-emerald-500 shadow-[0_0_10px_#10b981]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-emerald-500/10 p-6 border border-emerald-500/30">
+                        <span class="text-emerald-500 text-xs block mb-2">PACKET_FLOW</span>
+                        <div class="flex gap-1">
+                            <div class="w-2 h-4 bg-emerald-500"></div>
+                            <div class="w-2 h-4 bg-emerald-500"></div>
+                            <div class="w-2 h-4 bg-slate-800"></div>
+                        </div>
+                    </div>
+                </div>
+                <button
+                    class="group flex items-center gap-4 text-emerald-500 font-black text-2xl hover:translate-x-4 transition-transform">
+                    ACCESS_DASHBOARD
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="3">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+            <!-- HERO VARIATION 05: CYBER-GLITCH -->
+            <section class="demo-item mb-40">
+                <div
+                    class="hero-05 h-[500px] bg-black flex flex-col items-center justify-center relative overflow-hidden rounded-3xl border border-pink-500/40">
+                    <style>
+                        .glitch-wrap {
+                            position: relative;
+                            color: white;
+                            font-size: 8rem;
+                            font-weight: 900;
+                            text-transform: uppercase;
+                        }
+
+                        .glitch-wrap::before,
+                        .glitch-wrap::after {
+                            content: 'OVERRIDE';
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                        }
+
+                        .glitch-wrap::before {
+                            left: 2px;
+                            text-shadow: -2px 0 #ff00ea;
+                            clip: rect(44px, 450px, 56px, 0);
+                            animation: glitch-anim 5s infinite linear alternate-reverse;
+                        }
+
+                        .glitch-wrap::after {
+                            left: -2px;
+                            text-shadow: -2px 0 #00f2ff;
+                            clip: rect(44px, 450px, 56px, 0);
+                            animation: glitch-anim2 5s infinite linear alternate-reverse;
+                        }
+
+                        @keyframes glitch-anim {
+                            0% {
+                                clip: rect(31px, 9999px, 94px, 0);
+                            }
+
+                            20% {
+                                clip: rect(62px, 9999px, 42px, 0);
+                            }
+
+                            100% {
+                                clip: rect(10px, 9999px, 85px, 0);
+                            }
+                        }
+
+                        @keyframes glitch-anim2 {
+                            0% {
+                                clip: rect(20px, 9999px, 60px, 0);
+                            }
+
+                            60% {
+                                clip: rect(80px, 9999px, 20px, 0);
+                            }
+
+                            100% {
+                                clip: rect(40px, 9999px, 90px, 0);
+                            }
+                        }
+                    </style>
+                    <div class="glitch-wrap">OVERRIDE</div>
+                    <div
+                        class="mt-8 px-6 py-2 border-y border-pink-500 text-pink-500 font-mono tracking-[1rem] animate-pulse">
+                        SYSTEM_FAILURE_DETECTION</div>
+                    <button
+                        class="mt-12 text-white font-black hover:text-pink-500 transition-colors">FORCE_REBOOT_SYS</button>
+                </div>
+                <!-- PROFILE VARIATION 01: CENTERED PROFILE -->
+                <section class="demo-item mb-40">
+                    <div
+                        class="profile-center bg-black/60 p-16 flex flex-col items-center text-center rounded-3xl border border-violet-500/30 group">
+                        <style>
+                            .prof-img-01 {
+                                width: 180px;
+                                height: 180px;
+                                border-radius: 50%;
+                                border: 4px solid #8b5cf6;
+                                padding: 6px;
+                                transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.5s;
+                                background: black;
+                            }
+
+                            .profile-center:hover .prof-img-01 {
+                                transform: scale(1.1) rotate(5deg);
+                                box-shadow: 0 0 40px #8b5cf6;
+                            }
+                        </style>
+                        <img src="https://image2url.com/r2/default/images/1770611636663-21ddcba8-ff19-4d14-96af-7ce2976b4bf0.jpeg"
+                            alt="N Satish Kumar" class="prof-img-01 mb-8 object-cover">
+                        <h2 class="text-5xl font-black text-white mb-2 tracking-tighter">N Satish Kumar</h2>
+                        <div class="text-violet-500 font-mono tracking-[0.5rem] uppercase mb-6 text-sm">UI Architecture
+                            Lead</div>
+                        <p class="text-slate-400 max-w-xl text-lg leading-relaxed mb-10">Pioneering modular interface
+                            systems for next-gen web applications. Expert in high-performance CSS and Flux-based UI
+                            architectures.</p>
+                        <div class="flex gap-6">
+                            <button
+                                class="px-8 py-3 bg-violet-600 text-white font-black hover:bg-violet-500 transition-all rounded-full">FOLLOW_SYS</button>
+                            <button
+                                class="px-8 py-3 border border-violet-600 text-violet-500 font-black hover:bg-violet-600/10 transition-all rounded-full">PROJECTS</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PROFILE VARIATION 02: LEFT TEXT / RIGHT PROFILE -->
+                <section class="demo-item mb-40">
+                    <div
+                        class="profile-lr grid grid-cols-1 lg:grid-cols-2 gap-12 items-center p-12 bg-gradient-to-r from-[#0a1a1f] to-black border-r-[10px] border-cyan-500 rounded-lg group">
+                        <style>
+                            .prof-img-02 {
+                                width: 100%;
+                                height: 400px;
+                                object-fit: cover;
+                                filter: grayscale(1) contrast(1.2);
+                                transition: filter 0.5s, transform 0.8s;
+                            }
+
+                            .profile-lr:hover .prof-img-02 {
+                                filter: grayscale(0) contrast(1);
+                                transform: scale(1.05);
+                            }
+                        </style>
+                        <div class="order-2 lg:order-1">
+                            <h2 class="text-6xl font-black text-cyan-400 mb-6 uppercase tracking-tight">Full
+                                Stack<br>Visionary</h2>
+                            <h3 class="text-2xl font-bold text-white mb-4">B Teja Sri</h3>
+                            <p class="text-slate-300 text-xl mb-8 leading-relaxed max-w-md">Bridging the gap between
+                                design and development with scalable, node-driven solutions. Dedicated to visual
+                                excellence and technical precision.</p>
+                            <div class="grid grid-cols-2 gap-4 mb-10">
+                                <div
+                                    class="p-4 border border-cyan-500/20 bg-cyan-900/10 text-cyan-500 font-mono text-xs">
+                                    SKILLS: REACT, TAILWIND, THREE.JS</div>
+                                <div
+                                    class="p-4 border border-cyan-500/20 bg-cyan-900/10 text-cyan-500 font-mono text-xs">
+                                    EXP: 8+ YEARS ARCHITECTURE</div>
+                            </div>
+                            <button
+                                class="text-cyan-400 font-black flex items-center gap-3 group-hover:gap-6 transition-all duration-300">
+                                INITIALIZE_CONTACT <svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+                                    stroke="currentColor" stroke-width="3">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="order-1 lg:order-2 overflow-hidden rounded-2xl shadow-2xl">
+                            <img src="https://pub-1407f82391df4ab1951418d04be76914.r2.dev/uploads/2d32a9e3-a9de-4944-8e8a-5204acd21656.jpeg"
+                                alt="B Teja Sri" class="prof-img-02">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PROFILE VARIATION 03: LEFT PROFILE / RIGHT TEXT -->
+                <section class="demo-item mb-40">
+                    <div
+                        class="profile-rl grid grid-cols-1 lg:grid-cols-2 gap-12 items-center p-16 bg-[#0c0c0c] border border-white/5 rounded-[40px] group overflow-hidden">
+                        <style>
+                            .prof-mask {
+                                width: 100%;
+                                height: 450px;
+                                background: url('https://image2url.com/r2/default/images/1772355586884-21469a76-bd90-4a9d-b729-ccabd80ef38b.jpeg');
+                                background-size: cover;
+                                background-position: center;
+                                border-radius: 40px;
+                                position: relative;
+                                overflow: hidden;
+                            }
+
+                            .prof-mask::after {
+                                content: '';
+                                position: absolute;
+                                inset: 0;
+                                background: linear-gradient(to top, #d4af3733, transparent);
+                                mix-blend-mode: overlay;
+                                transition: opacity 0.5s;
+                            }
+
+                            .profile-rl:hover .prof-mask::after {
+                                opacity: 0;
+                            }
+                        </style>
+                        <div class="prof-mask shadow-[0_0_50px_rgba(212,175,55,0.1)]"></div>
+                        <div>
+                            <div class="w-12 h-1 bg-yellow-500 mb-8"></div>
+                            <h2 class="text-5xl font-black text-white mb-6">Mastery through<br><span
+                                    class="text-yellow-500 italic">Alpha Logic</span></h2>
+                            <h3 class="text-3xl font-bold text-white mb-4">C Ajay Kumar</h3>
+                            <p class="text-slate-400 text-lg mb-8 leading-relaxed">Developing the blueprint for the next
+                                generation of high-speed web interfaces. Every pixel is calculated, every animation is
+                                synced.</p>
+                            <div class="flex flex-col gap-4 font-mono text-sm">
+                                <div class="flex items-center gap-3 text-yellow-500">
+                                    <span class="w-2 h-2 bg-yellow-500 rounded-full"></span> SYSTEM_INTEGRITY: 100%
+                                </div>
+                                <div class="flex items-center gap-3 text-yellow-500">
+                                    <span class="w-2 h-2 bg-yellow-500 rounded-full"></span> NODE_OVERRIDE: ENABLED
+                                </div>
+                            </div>
+                            <div class="mt-12 flex items-center gap-10">
+                                <img src="https://image2url.com/r2/default/images/1772305406119-80e0ffb7-52e3-467e-8243-7e0feaab68bc.jpeg"
+                                    class="w-12 h-12 grayscale opacity-50">
+                                <button
+                                    class="px-10 py-4 bg-yellow-500 text-black font-black uppercase rounded-lg hover:bg-white transition-colors">SECURE_PROFILE</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PROFILE VARIATION 04: CYBER-RING PULSE (CYAN) -->
+                    <section class="demo-item mb-40">
+                        <div
+                            class="profile-variant grid grid-cols-1 lg:grid-cols-2 gap-16 items-center p-16 bg-[#050b10] border border-cyan-500/20 rounded-[50px] group relative overflow-hidden">
+                            <style>
+                                @keyframes ring-pulse {
+                                    0% {
+                                        box-shadow: 0 0 0 0 rgba(128, 224, 255, 0.4);
+                                    }
+
+                                    70% {
+                                        box-shadow: 0 0 0 20px rgba(128, 224, 255, 0);
+                                    }
+
+                                    100% {
+                                        box-shadow: 0 0 0 0 rgba(128, 224, 255, 0);
+                                    }
+                                }
+
+                                @keyframes reveal-up {
+                                    from {
+                                        transform: translateY(30px);
+                                        opacity: 0;
+                                        filter: blur(10px);
+                                    }
+
+                                    to {
+                                        transform: translateY(0);
+                                        opacity: 1;
+                                        filter: blur(0);
+                                    }
+                                }
+
+                                .ring-prof-04 {
+                                    width: 300px;
+                                    height: 300px;
+                                    border-radius: 50%;
+                                    border: 2px solid #00f2ff;
+                                    padding: 10px;
+                                    position: relative;
+                                    z-index: 2;
+                                    animation: ring-pulse 2s infinite;
+                                }
+
+                                .reveal-1 {
+                                    animation: reveal-up 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+                                    opacity: 0;
+                                }
+
+                                .reveal-2 {
+                                    animation: reveal-up 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards;
+                                    opacity: 0;
+                                }
+
+                                .reveal-3 {
+                                    animation: reveal-up 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.6s forwards;
+                                    opacity: 0;
+                                }
+                            </style>
+                            <div class="flex justify-center">
+                                <img src="https://image2url.com/r2/default/images/1772355654222-1c826472-ceb5-4ebe-b411-56463ed660f9.jpeg"
+                                    alt="Y Naveen Kumar" class="ring-prof-04 object-cover shadow-[0_0_50px_#00f2ff55]">
+                            </div>
+                            <div class="text-right">
+                                <div class="text-cyan-400 font-mono tracking-[1rem] mb-4 reveal-1">CORE_ENGINEER</div>
+                                <h2 class="text-6xl font-black text-white mb-6 uppercase reveal-2">Y Naveen<br>Kumar
+                                </h2>
+                                <p class="text-slate-400 text-lg leading-relaxed mb-10 reveal-3">Specializing in
+                                    sub-atomic rendering and neural interface design. Building the foundations of the
+                                    Alpha Node ecosystem.</p>
+                                <button
+                                    class="px-12 py-3 bg-cyan-500 text-black font-black uppercase tracking-widest hover:scale-110 transition-transform reveal-3">SYNC_PROTOCOL</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROFILE VARIATION 05: SOLAR FLARE (GOLD) -->
+                    <section class="demo-item mb-40">
+                        <div
+                            class="profile-variant grid grid-cols-1 lg:grid-cols-2 gap-16 items-center p-16 bg-gradient-to-br from-[#100c05] to-black border-l-[15px] border-yellow-500 rounded-2xl group">
+                            <style>
+                                .flare-prof {
+                                    width: 320px;
+                                    height: 320px;
+                                    border-radius: 50%;
+                                    border: 8px solid #d4af37;
+                                    object-fit: cover;
+                                    filter: drop-shadow(0 0 30px #d4af37);
+                                    transition: transform 0.8s ease;
+                                }
+
+                                .profile-variant:hover .flare-prof {
+                                    transform: rotate(10deg) scale(1.05);
+                                }
+
+                                @keyframes slide-reveal {
+                                    from {
+                                        transform: translateX(50px);
+                                        opacity: 0;
+                                    }
+
+                                    to {
+                                        transform: translateX(0);
+                                        opacity: 1;
+                                    }
+                                }
+
+                                .slide-1 {
+                                    animation: slide-reveal 1s ease forwards;
+                                    opacity: 0;
+                                }
+
+                                .slide-2 {
+                                    animation: slide-reveal 1s ease 0.4s forwards;
+                                    opacity: 0;
+                                }
+                            </style>
+                            <div class="flex justify-center lg:justify-start">
+                                <img src="https://image2url.com/r2/default/images/1772355694969-5f10d4c8-9233-42b9-b69b-9950c1f2c2ac.jpeg"
+                                    alt="K Narendra" class="flare-prof">
+                            </div>
+                            <div>
+                                <h2
+                                    class="text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 to-yellow-600 mb-4 slide-1">
+                                    K Narendra</h2>
+                                <p class="text-yellow-500 font-mono italic mb-8 slide-1">"The light of logic powers the
+                                    node."</p>
+                                <p class="text-slate-300 text-xl leading-relaxed mb-10 slide-2">Senior Architect
+                                    focusing on solar-powered data centers and high-heat visual processing units. Every
+                                    system is a beacon.</p>
+                                <div class="flex gap-4 slide-2">
+                                    <div
+                                        class="h-14 w-14 rounded bg-yellow-500/10 border border-yellow-500/40 flex items-center justify-center text-yellow-500 font-black">
+                                        L1</div>
+                                    <div
+                                        class="h-14 w-14 rounded bg-yellow-500/10 border border-yellow-500/40 flex items-center justify-center text-yellow-500 font-black">
+                                        L2</div>
+                                    <div
+                                        class="h-14 w-14 rounded bg-yellow-500/10 border border-yellow-500/40 flex items-center justify-center text-yellow-500 font-black">
+                                        L3</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROFILE VARIATION 06: EMERALD MATRIX (GREEN) -->
+                    <section class="demo-item mb-40">
+                        <div
+                            class="profile-variant grid grid-cols-1 lg:grid-cols-2 gap-16 items-center p-16 bg-slate-950 border border-emerald-500/30 rounded-3xl relative">
+                            <style>
+                                .matrix-ring {
+                                    width: 280px;
+                                    height: 280px;
+                                    border-radius: 50%;
+                                    border: 3px dashed #10b981;
+                                    padding: 15px;
+                                    animation: spin 20s linear infinite;
+                                }
+
+                                @keyframes spin {
+                                    100% {
+                                        transform: rotate(360deg);
+                                    }
+                                }
+
+                                .matrix-prof {
+                                    position: absolute;
+                                    inset: 20px;
+                                    border-radius: 50%;
+                                    object-fit: cover;
+                                    transition: filter 0.5s;
+                                    z-index: 5;
+                                }
+
+                                .reveal-matrix {
+                                    animation: matrix-fade 1.5s steps(10) forwards;
+                                    opacity: 0;
+                                }
+
+                                @keyframes matrix-fade {
+                                    from {
+                                        opacity: 0;
+                                        transform: scale(0.9);
+                                    }
+
+                                    to {
+                                        opacity: 1;
+                                        transform: scale(1);
+                                    }
+                                }
+                            </style>
+                            <div class="flex justify-center relative">
+                                <div class="matrix-ring"></div>
+                                <img src="https://image2url.com/r2/default/images/1772355736919-709542c8-e994-4580-869a-4a97eb03b6c1.jpeg"
+                                    alt="I Mani Shankar" class="matrix-prof grayscale hover:grayscale-0">
+                            </div>
+                            <div class="reveal-matrix">
+                                <div class="px-4 py-1 bg-emerald-500 text-black font-mono text-[10px] w-fit mb-6">
+                                    SECURE_LINK_ACTIVE</div>
+                                <h2 class="text-5xl font-black text-emerald-500 mb-6 tracking-widest uppercase">
+                                    I Mani Shankar</h2>
+                                <p class="text-emerald-500/60 font-mono text-sm leading-relaxed mb-8">Specialist in
+                                    decentralized security and encrypted packet routing across the Alpha infrastructure.
+                                    Invisible, yet omnipresent.</p>
+                                <ul class="text-emerald-400 font-mono text-xs space-y-2">
+                                    <li>> PING_TEST: SUCCESS</li>
+                                    <li>> TRACE_ROUTE: CLOAKED</li>
+                                    <li>> NODE_OVERRIDE: STANDBY</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROFILE VARIATION 07: NEON SUNSET (PINK) -->
+                    <section class="demo-item mb-40">
+                        <div
+                            class="profile-variant grid grid-cols-1 lg:grid-cols-2 gap-16 items-center p-16 bg-black rounded-[100px] border-b-[20px] border-pink-500">
+                            <style>
+                                .sunset-prof {
+                                    width: 300px;
+                                    height: 300px;
+                                    border-radius: 50%;
+                                    padding: 5px;
+                                    background: linear-gradient(135deg, #ff00ea, #8b5cf6);
+                                    box-shadow: 0 0 60px rgba(255, 0, 234, 0.3);
+                                }
+
+                                @keyframes blur-reveal {
+                                    from {
+                                        filter: blur(20px);
+                                        opacity: 0;
+                                        transform: scale(1.1);
+                                    }
+
+                                    to {
+                                        filter: blur(0);
+                                        opacity: 1;
+                                        transform: scale(1);
+                                    }
+                                }
+
+                                .blur-in {
+                                    animation: blur-reveal 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+                                }
+                            </style>
+                            <div class="flex justify-center">
+                                <img src="https://image2url.com/r2/default/images/1772355782794-9a912f96-b993-4e95-bdc4-36b6e6cddd3a.jpeg"
+                                    alt="KSai Nath" class="sunset-prof object-cover blur-in">
+                            </div>
+                            <div>
+                                <h2 class="text-6xl font-black text-pink-500 mb-4 uppercase blur-in"
+                                    style="animation-delay: 0.2s;">K Sai Nath</h2>
+                                <div class="h-1 w-32 bg-pink-500 mb-8 blur-in" style="animation-delay: 0.4s;"></div>
+                                <p class="text-slate-400 text-xl font-light leading-relaxed mb-10 blur-in"
+                                    style="animation-delay: 0.6s;">Creative Director for visual-heavy flux interfaces.
+                                    Blending the lines between retro-synth aesthetics and modern functionality.</p>
+                                <div class="flex items-center gap-6 blur-in" style="animation-delay: 0.8s;">
+                                    <button
+                                        class="w-12 h-12 rounded bg-pink-500 shadow-[0_0_20px_#ff00ea] flex items-center justify-center font-black text-black">IG</button>
+                                    <button
+                                        class="w-12 h-12 rounded bg-pink-500 shadow-[0_0_20px_#ff00ea] flex items-center justify-center font-black text-black">TW</button>
+                                    <button
+                                        class="w-12 h-12 rounded bg-pink-500 shadow-[0_0_20px_#ff00ea] flex items-center justify-center font-black text-black">BE</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROFILE VARIATION 08: PHANTOM FROST (WHITE) -->
+                    <section class="demo-item mb-40">
+                        <div
+                            class="profile-variant grid grid-cols-1 lg:grid-cols-2 gap-16 items-center p-20 bg-white/5 backdrop-blur-xl border border-white/20 rounded-lg group">
+                            <style>
+                                .phantom-prof {
+                                    width: 340px;
+                                    height: 340px;
+                                    border-radius: 50%;
+                                    opacity: 0.8;
+                                    filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.2));
+                                    transition: 0.5s;
+                                }
+
+                                .profile-variant:hover .phantom-prof {
+                                    opacity: 1;
+                                    filter: drop-shadow(0 0 60px rgba(255, 255, 255, 0.4));
+                                    transform: translateY(-10px);
+                                }
+
+                                @keyframes scale-reveal {
+                                    from {
+                                        transform: scale(0.5);
+                                        opacity: 0;
+                                    }
+
+                                    to {
+                                        transform: scale(1);
+                                        opacity: 1;
+                                    }
+                                }
+
+                                .scale-pop {
+                                    animation: scale-reveal 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+                                    opacity: 0;
+                                }
+                            </style>
+                            <div class="flex justify-center">
+                                <img src="https://image2url.com/r2/default/images/1772356924756-791c152b-7a47-4d6e-b234-8a57d0b4b268.jpeg"
+                                    alt="N Satish Kumar" class="phantom-prof object-cover">
+                            </div>
+                            <div class="text-left">
+                                <div class="text-[10px] text-white/50 tracking-[0.8rem] uppercase mb-4 scale-pop">
+                                    Sub_Zero_Lead</div>
+                                <h2 class="text-8xl font-black text-white hover:italic transition-all duration-500 mb-6 scale-pop"
+                                    style="animation-delay: 0.2s;">N Satish Kumar</h2>
+                                <p class="text-white/70 text-lg italic leading-relaxed mb-10 scale-pop"
+                                    style="animation-delay: 0.4s;">Mastering the art of clean, high-contrast UI systems.
+                                    Where simplicity meets the absolute edge of performance.</p>
+                                <button
+                                    class="px-10 py-4 border-2 border-white text-white font-black hover:bg-white hover:text-black transition-all scale-pop"
+                                    style="animation-delay: 0.6s;">ACCESS_DATA</button>
+                            </div>
+                        </div>
+                        <!-- PROFILE VARIATION 09: 3D ISOMETRIC TILT (BLUE) -->
+                        <section class="demo-item mb-40">
+                            <div
+                                class="profile-3d p-16 bg-[#020b18] rounded-[40px] border border-blue-500/20 group perspective-[1000px]">
+                                <style>
+                                    .iso-card {
+                                        transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+                                        transform-style: preserve-3d;
+                                    }
+
+                                    .profile-3d:hover .iso-card {
+                                        transform: rotateY(15deg) rotateX(10deg);
+                                    }
+
+                                    .iso-prof {
+                                        width: 300px;
+                                        height: 300px;
+                                        border-radius: 20px;
+                                        object-fit: cover;
+                                        transform: translateZ(50px);
+                                        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+                                    }
+
+                                    .iso-text {
+                                        transform: translateZ(80px);
+                                    }
+                                </style>
+                                <div class="iso-card grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                                    <div class="flex justify-center">
+                                        <img src="https://image2url.com/r2/default/images/1772357927800-0c3c8ef6-8d42-4c69-b21d-8ef611dbe581.jpg"
+                                            alt="C Ajay Kumar" class="iso-prof border-4 border-blue-500">
+                                    </div>
+                                    <div class="iso-text">
+                                        <h2 class="text-6xl font-black text-blue-400 mb-6 uppercase leading-none">
+                                            C Ajay<br>Kumar</h2>
+                                        <p class="text-slate-400 text-lg leading-relaxed mb-8">Architecting interfaces
+                                            with true spatial depth. This component uses perspective mapping to react to
+                                            the digital environment.</p>
+                                        <div class="flex gap-4">
+                                            <span
+                                                class="px-4 py-2 bg-blue-500/10 border border-blue-500 text-blue-500 font-mono text-xs">DEPTH:
+                                                50PX</span>
+                                            <span
+                                                class="px-4 py-2 bg-blue-500/10 border border-blue-500 text-blue-500 font-mono text-xs">V-SYNTH:
+                                                ON</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- PROFILE VARIATION 10: 3D FLOATING ORBIT (CRIMSON) -->
+                        <section class="demo-item mb-40">
+                            <div
+                                class="profile-orbit h-[500px] bg-black rounded-full border border-red-500/20 flex items-center justify-center relative overflow-hidden group">
+                                <style>
+                                    .orbit-ring {
+                                        position: absolute;
+                                        width: 450px;
+                                        height: 450px;
+                                        border: 2px solid #ef4444;
+                                        border-radius: 50%;
+                                        animation: orbit-rot 10s linear infinite;
+                                        transform-style: preserve-3d;
+                                        opacity: 0.3;
+                                    }
+
+                                    .orbit-ring::after {
+                                        content: '';
+                                        position: absolute;
+                                        top: -10px;
+                                        left: 50%;
+                                        width: 20px;
+                                        height: 20px;
+                                        background: #ef4444;
+                                        border-radius: 50%;
+                                        box-shadow: 0 0 20px #ef4444;
+                                    }
+
+                                    @keyframes orbit-rot {
+                                        from {
+                                            transform: rotateX(75deg) rotateZ(0deg);
+                                        }
+
+                                        to {
+                                            transform: rotateX(75deg) rotateZ(360deg);
+                                        }
+                                    }
+
+                                    .orbit-prof {
+                                        width: 250px;
+                                        height: 250px;
+                                        border-radius: 50%;
+                                        z-index: 10;
+                                        border: 5px solid #ef4444;
+                                        padding: 5px;
+                                        transition: 0.5s;
+                                    }
+
+                                    .profile-orbit:hover .orbit-prof {
+                                        transform: scale(1.1);
+                                        box-shadow: 0 0 50px rgba(239, 68, 68, 0.4);
+                                    }
+                                </style>
+                                <div class="orbit-ring"></div>
+                                <div class="orbit-ring"
+                                    style="animation-delay: -5s; transform: rotateX(75deg) rotateY(45deg);"></div>
+                                <div class="relative z-20 text-center flex flex-col items-center">
+                                    <img src="https://image2url.com/r2/default/images/1772358124731-f87d9fc3-196e-470a-b7b2-a40d5a8f5c7d.jpeg"
+                                        alt="N Satish Kumar" class="orbit-prof object-cover mb-8">
+                                    <h2 class="text-4xl font-black text-red-500 tracking-[0.5rem] uppercase mb-2">
+                                        N Satish Kumar</h2>
+                                    <p class="text-white/40 font-mono text-sm uppercase">Orbiting the core Alpha Node
+                                    </p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- PROFILE VARIATION 11: 3D PARALLAX LAYERS (LAVENDER) -->
+                        <section class="demo-item mb-40">
+                            <div
+                                class="profile-parallax p-16 bg-[#0f0a1a] rounded-3xl border border-purple-500/30 group relative overflow-hidden">
+                                <style>
+                                    .layer-bg {
+                                        position: absolute;
+                                        inset: 0;
+                                        background: radial-gradient(circle at 70% 30%, #a855f722, transparent);
+                                        opacity: 0;
+                                        transition: 0.5s;
+                                    }
+
+                                    .profile-parallax:hover .layer-bg {
+                                        opacity: 1;
+                                    }
+
+                                    .para-prof {
+                                        width: 350px;
+                                        height: 350px;
+                                        border-radius: 40px;
+                                        transform: rotateY(-10deg) rotateX(5deg);
+                                        transition: 0.8s;
+                                        box-shadow: -20px 20px 40px rgba(0, 0, 0, 0.6);
+                                    }
+
+                                    .profile-parallax:hover .para-prof {
+                                        transform: rotateY(0) rotateX(0);
+                                    }
+
+                                    .para-float {
+                                        position: absolute;
+                                        top: 20%;
+                                        right: 10%;
+                                        animation: float 4s ease-in-out infinite;
+                                        z-index: 15;
+                                    }
+                                </style>
+                                <div class="layer-bg"></div>
+                                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                                    <div class="relative">
+                                        <img src="https://pub-1407f82391df4ab1951418d04be76914.r2.dev/uploads/2d32a9e3-a9de-4944-8e8a-5204acd21656.jpeg"
+                                            alt="B Teja Sri"
+                                            class="para-prof object-cover border-b-8 border-purple-500">
+                                        <div
+                                            class="para-float bg-purple-500 text-black font-black p-4 rounded-xl shadow-2xl">
+                                            LVL_99</div>
+                                    </div>
+                                    <div>
+                                        <h2 class="text-7xl font-black text-white mb-6">B Teja<br><span
+                                                class="text-purple-500">Sri</span></h2>
+                                        <p class="text-purple-300 text-xl leading-relaxed mb-10">Manipulating the visual
+                                            fabric of the web. This interface layer exists across multiple dimensions of
+                                            the node stack.</p>
+                                        <button
+                                            class="group flex items-center gap-4 text-purple-500 font-black text-2xl">
+                                            ENTER_PHASE <div
+                                                class="w-10 h-[2px] bg-purple-500 group-hover:w-20 transition-all">
+                                            </div>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+    </main>
+
+    <footer class="mt-40 text-center border-t border-white/10 pt-20">
+        <h3 class="text-3xl font-black text-white mb-4">ALPHA_NS_UI</h3>
+        <p class="text-slate-500 font-mono text-sm uppercase tracking-widest">Global Framework // Developed by N Satish
+            Kumar</p>
+    </footer>
+
+    <script id="showcase-logic">
+        document.addEventListener("DOMContentLoaded", () => {
+            const items = document.querySelectorAll('.demo-item');
+            const cssContent = document.getElementById('core-css').innerText.trim();
+
+            items.forEach((item, index) => {
+                const visualHTML = item.innerHTML;
+                const rawHTML = visualHTML.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+                item.innerHTML = `
+                <div class="flex flex-col xl:flex-row shadow-2xl bg-[#050510] border border-white/10 overflow-hidden">
+                    <!-- Source Code -->
+                    <div class="w-full xl:w-[450px] shrink-0 border-b xl:border-b-0 xl:border-r border-white/10 flex flex-col">
+                        <div class="bg-slate-900 p-4 border-b border-white/10 flex justify-between items-center">
+                            <span class="text-[10px] font-black text-cyan-400">HERO_TYPE_${index + 1}.JSX</span>
+                            <button class="copy-btn text-[10px] bg-cyan-500 text-black px-3 py-1 font-bold" data-code="${encodeURIComponent(visualHTML.trim())}">COPY_CODE</button>
+                        </div>
+                        <div class="p-6 overflow-auto text-[11px] font-mono text-slate-500 h-[250px] xl:h-full">
+                            <pre>${rawHTML.trim()}</pre>
+                        </div>
+                    </div>
+                    <!-- Live Preview -->
+                    <div class="flex-grow p-12 bg-[#020617] relative">
+                         <div class="absolute top-4 right-4 text-[9px] font-black text-white/20">PREVIEW_MODE</div>
+                        ${visualHTML}
+                    </div>
+                </div>
+                `;
+            });
+
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const html = decodeURIComponent(e.target.dataset.code);
+                    const payload = `<!-- ALPHA_NS HERO COMPONENT -->\n<style>\n${cssContent}\n</style>\n\n${html}`;
+                    navigator.clipboard.writeText(payload).then(() => {
+                        const original = e.target.textContent;
+                        e.target.textContent = "COPIED!";
+                        setTimeout(() => e.target.textContent = original, 2000);
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
